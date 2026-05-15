@@ -1,0 +1,26 @@
+[
+    {
+        "username": {
+            "Victor234": {
+                "fullname": "Victor Boniface Caleb",
+                "dob": "02 - 04 - 2005",
+                "level": 4,
+                "parentno": "080#\udce2\udc82########",
+                "studentno": "",
+                "Rank": "A"
+            }
+        }
+    },
+    {
+        "username": {
+            "Miracle23": {
+                "fullname": "Miracle Chidindu Christian",
+                "dob": "3 - 4 - 2006",
+                "level": 4,
+                "parentno": "080#########",
+                "studentno": "",
+                "Rank": "B"
+            }
+        }
+    }
+]

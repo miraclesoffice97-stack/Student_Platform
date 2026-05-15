@@ -1,0 +1,676 @@
+'function' object is not iterable
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/tmp/tmp.8qkJmeRfvB", line 201, in login_mn
+    fopt = filter(self.cot, lambda x: user_in == x["username"] and password == x["password"])
+TypeError: 'function' object is not iterable
+name 'user_in' is not defined
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/tmp/tmp.Ir4lUUPsMg", line 193, in login_mn
+    if user_in == "x".lower():
+       ^^^^^^^
+NameError: name 'user_in' is not defined. Did you mean: 'self.user_in'?
+name 'password' is not defined
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/tmp/tmp.AgkVcb00EZ", line 196, in login_mn
+    if password == "x".lower():
+       ^^^^^^^^
+NameError: name 'password' is not defined. Did you mean: 'self.password'?
+name 'password' is not defined
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/tmp/tmp.yPIHFkWvup", line 199, in login_mn
+    elif password == "?":
+         ^^^^^^^^
+NameError: name 'password' is not defined. Did you mean: 'self.password'?
+name 'logger' is not defined
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/tmp/tmp.F56YQOCpaq", line 223, in uppsw
+    conf_code = int(input("Enter Code or 0 to resend new code: "))
+ValueError: invalid literal for int() with base 10: ''
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/tmp/tmp.F56YQOCpaq", line 200, in login_mn
+    self.uppsw()
+    ~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/tmp/tmp.F56YQOCpaq", line 268, in uppsw
+    logger.error(f"Recorded {e}")
+    ^^^^^^
+NameError: name 'logger' is not defined. Did you mean: 'self.logger'?
+name 'logger' is not defined
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/tmp/tmp.vxPjacsl7i", line 228, in uppsw
+    conf_code = int(input("Enter Code: "))
+ValueError: invalid literal for int() with base 10: ''
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/data/data/com.termux/files/usr/tmp/tmp.vxPjacsl7i", line 202, in login_mn
+    self.uppsw()
+    ~~~~~~~~~~^^
+  File "/data/data/com.termux/files/usr/tmp/tmp.vxPjacsl7i", line 282, in uppsw
+    logger.error(f"Recorded {e}")
+    ^^^^^^
+NameError: name 'logger' is not defined. Did you mean: 'self.logger'?
+Home.__init__() missing 2 required positional arguments: 'username' and 'logger'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r = main.Profile()
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 45, in __init__
+    super().__init__()
+    ~~~~~~~~~~~~~~~~^^
+TypeError: Home.__init__() missing 2 required positional arguments: 'username' and 'logger'
+'Profile' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r = main.Profile()
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 45, in __init__
+    super().__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'Profile' object has no attribute 'username'
+name 'username' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r = main.Profile()
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 45, in __init__
+    super().__init__(username, logger)
+                     ^^^^^^^^
+NameError: name 'username' is not defined
+'Profile' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r = main.Profile()
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 45, in __init__
+    super().__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'Profile' object has no attribute 'username'
+Home.__init__() missing 2 required positional arguments: 'username' and 'logger'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r = main.Profile()
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 45, in __init__
+    super().__init__()
+    ~~~~~~~~~~~~~~~~^^
+TypeError: Home.__init__() missing 2 required positional arguments: 'username' and 'logger'
+Profile.__init__() missing 2 required positional arguments: 'username' and 'logger'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r = main.Profile()
+TypeError: Profile.__init__() missing 2 required positional arguments: 'username' and 'logger'
+name 'dash' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash.board()
+    ^^^^
+NameError: name 'dash' is not defined. Did you mean: 'hash'?
+'Home' object has no attribute 'dash'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    self.dash.board()
+    ^^^^^^^^^
+AttributeError: 'Home' object has no attribute 'dash'
+'Home' object has no attribute 'board'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    self.board()
+    ^^^^^^^^^^
+AttributeError: 'Home' object has no attribute 'board'
+'dashboard' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard ()
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 42, in __init__
+    super().__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'dashboard' object has no attribute 'username'
+name 'username' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard ()
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 42, in __init__
+    super().__init__(username, logger)
+                     ^^^^^^^^
+NameError: name 'username' is not defined
+name 'prof' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 33, in homemn
+    prof.profile_set()
+    ^^^^
+NameError: name 'prof' is not defined
+Error: name 'profile' is not defined
+Error: name 'profile' is not defined
+Error: name 'var' is not defined
+Error: name 'jaon' is not defined
+Error: 0
+0
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 242, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in profile_set
+    search = list(filter(lambda x: x[0]["username"] == self.username, self.profile))
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in <lambda>
+    search = list(filter(lambda x: x[0]["username"] == self.username, self.profile))
+                                   ~^^^
+KeyError: 0
+0
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 241, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in profile_set
+    search = list(filter(lambda x: x[0][self.username] == self.username, self.profile))
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in <lambda>
+    search = list(filter(lambda x: x[0][self.username] == self.username, self.profile))
+                                   ~^^^
+KeyError: 0
+0
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 241, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in profile_set
+    search = list(filter(lambda x: x[0]["username"] == self.username, self.profile))
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in <lambda>
+    search = list(filter(lambda x: x[0]["username"] == self.username, self.profile))
+                                   ~^^^
+KeyError: 0
+Profile.profile_set.<locals>.<lambda>() missing 1 required positional argument: 'x'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 241, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in profile_set
+    search = list(filter(lambda i,x: x[i]["username"] == self.username, self.profile))
+TypeError: Profile.profile_set.<locals>.<lambda>() missing 1 required positional argument: 'x'
+Profile.profile_set.<locals>.<lambda>() missing 1 required positional argument: 'i'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 241, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in profile_set
+    search = list(filter(lambda x, i: x[i]["username"] == self.username, self.profile))
+TypeError: Profile.profile_set.<locals>.<lambda>() missing 1 required positional argument: 'i'
+name 'i' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 241, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in profile_set
+    search = list(filter(lambda x: x[i]["username"] == self.username, self.profile))
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in <lambda>
+    search = list(filter(lambda x: x[i]["username"] == self.username, self.profile))
+                                     ^
+NameError: name 'i' is not defined. Did you mean: 'id'?
+cannot access local variable 'e' where it is not associated with a value
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 241, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 101, in profile_set
+    print(f"\n Error! {e}")
+                       ^
+UnboundLocalError: cannot access local variable 'e' where it is not associated with a value
+string indices must be integers, not 'str'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 241, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in profile_set
+    search = list(filter(lambda x: list(x)[0]["username"].keys() == self.username, self.profile))
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 76, in <lambda>
+    search = list(filter(lambda x: list(x)[0]["username"].keys() == self.username, self.profile))
+                                   ~~~~~~~~~~^^^^^^^^^^^^
+TypeError: string indices must be integers, not 'str'
+'dict_keys' object is not subscriptable
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 241, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 74, in profile_set
+    search = list(filter(lambda x: x["username"].keys()[0] == self.username, self.profile))
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 74, in <lambda>
+    search = list(filter(lambda x: x["username"].keys()[0] == self.username, self.profile))
+                                   ~~~~~~~~~~~~~~~~~~~~^^^
+TypeError: 'dict_keys' object is not subscriptable
+[Errno 2] No such file or directory: 'auth_data.json'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 226, in login_mn
+    with open("auth_data.json", "r") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'auth_data.json'
+[Errno 2] No such file or directory: 'auth_data.json'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 226, in login_mn
+    with open("auth_data.json", "r") as f:
+         ~~~~^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'auth_data.json'
+name 'Entry' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 31, in homemn
+    dash.board()
+    ~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 66, in board
+    match Entry:
+          ^^^^^
+NameError: name 'Entry' is not defined. Did you mean: 'entry'?
+Profile.__init__() missing 1 required positional argument: 'logger'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard(self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 118, in __init__
+    Profile.__init__(self.username, self.logger)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Profile.__init__() missing 1 required positional argument: 'logger'
+name 'search' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 62, in profile_set
+    if search:
+       ^^^^^^
+NameError: name 'search' is not defined. Did you mean: 'self.search'?
+Profile.__init__() missing 1 required positional argument: 'logger'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard(self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 118, in __init__
+    Profile.__init__(self.username, self.logger)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Profile.__init__() missing 1 required positional argument: 'logger'
+dashboard.__init__() takes 1 positional argument but 3 were given
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard(self.username, self.logger)
+TypeError: dashboard.__init__() takes 1 positional argument but 3 were given
+'dashboard' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard()#self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 118, in __init__
+    Profile.__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'dashboard' object has no attribute 'username'
+Profile.__init__() missing 3 required positional arguments: 'self', 'username', and 'logger'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard()#self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 118, in __init__
+    Profile.__init__()#self.username, self.logger)
+    ~~~~~~~~~~~~~~~~^^
+TypeError: Profile.__init__() missing 3 required positional arguments: 'self', 'username', and 'logger'
+Profile.__init__() missing 2 required positional arguments: 'username' and 'logger'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard()#self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 118, in __init__
+    Profile().__init__(self.username, self.logger)
+    ~~~~~~~^^
+TypeError: Profile.__init__() missing 2 required positional arguments: 'username' and 'logger'
+name 'username' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard()#self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 115, in __init__
+    self.username = username
+                    ^^^^^^^^
+NameError: name 'username' is not defined
+Profile.__init__() missing 2 required positional arguments: 'username' and 'logger'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard(self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 118, in __init__
+    Profile(self.username, self.logger).__init__()
+    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+TypeError: Profile.__init__() missing 2 required positional arguments: 'username' and 'logger'
+Profile.__init__() missing 2 required positional arguments: 'username' and 'logger'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard(self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 118, in __init__
+    Profile().__init__(self.username, self.logger)
+    ~~~~~~~^^
+TypeError: Profile.__init__() missing 2 required positional arguments: 'username' and 'logger'
+name 'search' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 30, in homemn
+    dash.board()
+    ~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 126, in board
+    Class: {search[0]["username"][self.username]["level"]}{search[0]["username"][self.username]["Rank"]}
+            ^^^^^^
+NameError: name 'search' is not defined
+'dashboard' object has no attribute 'search'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 30, in homemn
+    dash.board()
+    ~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 126, in board
+    Class: {self.search[0]["username"][self.username]["level"]}{self.search[0]["username"][self.username]["Rank"]}
+            ^^^^^^^^^^^
+AttributeError: 'dashboard' object has no attribute 'search'
+dashboard.__init__() takes 1 positional argument but 3 were given
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard(self.username, self.logger)
+TypeError: dashboard.__init__() takes 1 positional argument but 3 were given
+'dashboard' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard()
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 118, in __init__
+    super().__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'dashboard' object has no attribute 'username'
+'Profile' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 33, in homemn
+    prof = Profile()
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 49, in __init__
+    super().__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'Profile' object has no attribute 'username'
+'dashboard' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard()
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 118, in __init__
+    super().__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'dashboard' object has no attribute 'username'
+Profile.__init__() takes 1 positional argument but 3 were given
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 33, in homemn
+    prof = Profile(self.username, self.logger)
+TypeError: Profile.__init__() takes 1 positional argument but 3 were given
+Profile.__init__() takes 1 positional argument but 3 were given
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 33, in homemn
+    prof = Profile(self.username, self.logger)
+TypeError: Profile.__init__() takes 1 positional argument but 3 were given
+dashboard.__init__() takes 1 positional argument but 3 were given
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard(self.username, self.logger)
+TypeError: dashboard.__init__() takes 1 positional argument but 3 were given
+'dashboard' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard()#self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 119, in __init__
+    super().__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'dashboard' object has no attribute 'username'
+'dashboard' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard(self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 119, in __init__
+    super().__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'dashboard' object has no attribute 'username'
+'dashboard' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard(self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 121, in __init__
+    super().__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'dashboard' object has no attribute 'username'
+'dashboard' object has no attribute 'username'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 239, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 29, in homemn
+    dash = dashboard(self.username, self.logger)
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 118, in __init__
+    super().__init__(self.username, self.logger)
+                     ^^^^^^^^^^^^^
+AttributeError: 'dashboard' object has no attribute 'username'
+name 'old' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 231, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 96, in profile_set
+    self.editprof()
+    ~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 125, in editprof
+    self.search[0]["username"][self.username]["Rank"] = self.Rank if self.Rank else old["username"]
+                                                                                    ^^^
+NameError: name 'old' is not defined. Did you mean: 'ord'?
+dump() missing 1 required positional argument: 'fp'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 231, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 96, in profile_set
+    self.editprof()
+    ~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 142, in editprof
+    json.dump(self.profile)
+    ~~~~~~~~~^^^^^^^^^^^^^^
+TypeError: dump() missing 1 required positional argument: 'fp'
+Expecting value: line 1 column 1 (char 0)
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 231, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 34, in homemn
+    prof.profile_set()
+    ~~~~~~~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 62, in profile_set
+    self.read()
+    ~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 55, in read
+    self.file_read("profile_data.json")
+    ~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 52, in file_read
+    self.profile = json.load(f)
+                   ~~~~~~~~~^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/json/__init__.py", line 298, in load
+    return loads(fp.read(),
+        cls=cls, object_hook=object_hook,
+        parse_float=parse_float, parse_int=parse_int,
+        parse_constant=parse_constant, object_pairs_hook=object_pairs_hook, **kw)
+  File "/data/data/com.termux/files/usr/lib/python3.13/json/__init__.py", line 352, in loads
+    return _default_decoder.decode(s)
+           ~~~~~~~~~~~~~~~~~~~~~~~^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/json/decoder.py", line 345, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^
+  File "/data/data/com.termux/files/usr/lib/python3.13/json/decoder.py", line 363, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)
+Error: [Errno 2] No such file or directory: 'profile_data.json'
+[Errno 2] No such file or directory: 'profile_data.json'
+name 'tc' is not defined
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 240, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 32, in homemn
+    dash.board()
+    ~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 154, in board
+    time = tc.Tracker()
+           ^^
+NameError: name 'tc' is not defined. Did you mean: 'tr'?
+'Tracker' object has no attribute 'date'
+Home.__init__() takes 3 positional arguments but 4 were given
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 260, in login_mn
+    r = main.Home(match[0]["username"], self.logger, match[0]["username"] )
+TypeError: Home.__init__() takes 3 positional arguments but 4 were given
+'Home' object has no attribute 'email'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 261, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 33, in homemn
+    prof = Profile(self.username, self.logger, self.email)
+                                               ^^^^^^^^^^
+AttributeError: 'Home' object has no attribute 'email'
+dashboard.__init__() takes 3 positional arguments but 4 were given
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 261, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 30, in homemn
+    dash = dashboard(self.username, self.logger, self.email)
+TypeError: dashboard.__init__() takes 3 positional arguments but 4 were given
+'Tracker' object has no attribute 'keeperfile'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 261, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 31, in homemn
+    dash.board()
+    ~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 165, in board
+    time.keeperfile()
+    ^^^^^^^^^^^^^^^
+AttributeError: 'Tracker' object has no attribute 'keeperfile'
+'Tracker' object has no attribute 'keeperfile'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 261, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 31, in homemn
+    dash.board()
+    ~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 165, in board
+AttributeError: 'Tracker' object has no attribute 'keeperfile'
+'Tracker' object has no attribute 'keeperfile'
+Traceback (most recent call last):
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentacc.py", line 261, in login_mn
+    r.homemn()
+    ~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 31, in homemn
+    dash.board()
+    ~~~~~~~~~~^^
+  File "/storage/emulated/0/My_portfoli/potfolio2...v1.0.1 dc. ../brush_back/Studentmain.py", line 165, in board
+AttributeError: 'Tracker' object has no attribute 'keeperfile'
